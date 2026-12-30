@@ -10,13 +10,14 @@ import {
   ExternalLink,
   Send,
   Search,
-  ChevronDown,
-  Github,
   Play,
+  Code2,
+  ChevronDown,
   Menu,
   X,
-  PlusCircle
+  Layers
 } from 'lucide-react';
+
 import { projects, categories } from './data/projects';
 
 const ITEMS_PER_PAGE = 24;
