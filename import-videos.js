@@ -63,4 +63,5 @@ export const projects = ${JSON.stringify(projects, null, 2)};
 `;
 
 fs.writeFileSync('src/data/projects.js', output);
-console.log(\`Successfully imported \${projects.length} videos into src/data/projects.js!\`);
+console.log("Successfully imported " + projects.length + " videos into src/data/projects.js!");
+
