@@ -107,10 +107,15 @@ export default function App() {
             onClick={() => setActiveTab('home')}
             className="flex items-center gap-3 text-left focus:outline-none"
           >
-            <div className="p-2 rounded-lg bg-cyan-500/10 border border-cyan-500/30">
+            /*<div className="p-2 rounded-lg bg-cyan-500/10 border border-cyan-500/30">
               <Cpu className="w-6 h-6 text-cyan-400" />
-            </div>
-            <div>
+            </div>*/
+			  <img
+					src="/logo.png"
+					alt="TechTrends Logo"
+					className="w-10 h-10 rounded-lg object-cover border border-cyan-500/40 shadow-sm"
+			  />
+              <div>
               <span className="font-bold text-xl tracking-tight text-white">
                 Tech<span className="text-cyan-400">Trends</span>
               </span>
